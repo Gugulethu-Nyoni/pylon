@@ -1,5 +1,5 @@
 # pylon
-SaaS Application feature builder, guard and billing module.
+SaaS Application feature builder, guard and billing module with model->laser focus.
 
 ## SuperAdmin Setup Flow: Theoretical Model Relationships
 
