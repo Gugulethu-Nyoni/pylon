@@ -1,7 +1,7 @@
 # pylon
 SaaS Application feature builder, guard and billing module with model->laser focus.
 
-Roles based feature guarding and billing Nodejs module.
+Roles (RBAC) based feature guarding and billing Nodejs module.
 
 ## SuperAdmin Setup Flow: Theoretical Model Relationships
 
