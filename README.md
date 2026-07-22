@@ -393,5 +393,6 @@ semantq remove:route invoice -y
    - model:*:read (means on this model user can read all fields)
    - model:name:create (means on this model user can create name field)
    - Perhaps a toggle (mode) for model (existing) and field level perms
+   - Restructure for granularity
 
    
