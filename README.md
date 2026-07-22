@@ -3,7 +3,7 @@ SaaS Application feature builder, guard and billing module with model->laser foc
 
 Roles (RBAC) based feature guarding and billing Nodejs module.
 
-## SuperAdmin Setup Flow: Theoretical Model Relationships
+## SuperAdmin Setup Flow: Follow these theoretical Model Relationships
 
 ### **Step 1: Define Features (Foundation)**
 **Model: `Feature`**
